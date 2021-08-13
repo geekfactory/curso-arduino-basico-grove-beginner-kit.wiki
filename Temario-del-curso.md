@@ -20,7 +20,7 @@
 
 2. Estructura básica de un programa
    1. Introducción al concepto de funciones
-       * Concepto de caja negra en programación [https://es.wikipedia.org/wiki/Caja_negra_(sistemas)]
+       * Concepto de (caja negra en programación)[https://es.wikipedia.org/wiki/Caja_negra_(sistemas)]
    2. Las funciones loop y setup en un programa de Arduino
    3. Configuración de pines como entradas / salidas
       * Función pinMode()
