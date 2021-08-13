@@ -34,8 +34,14 @@
 3. Pines de entrada y salida digitales
    1. Configuración de pines como entradas / salidas
       * Función pinMode()
-   2. Modificando el valor de los pines de 
+   2. Escribiendo los pines de salida
       * Función digitalWrite()
+      * Función delay()
+   3. Conexión de un LED a la placa Arduino
+   4. PRACTICA1: Parpadeo
+      * Explicación del código
+      * Carga del primer programa
+      * Modificaciones y variaciones del programa básico
 
 
 
