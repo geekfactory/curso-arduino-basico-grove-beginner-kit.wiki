@@ -38,10 +38,15 @@
       * Función digitalWrite()
       * Función delay()
    3. Conexión de un LED a la placa Arduino
-   4. PRACTICA1: Parpadeo
+   4. **PRACTICA1:** Parpadeo
       * Explicación del código
       * Carga del primer programa
       * Modificaciones y variaciones del programa básico
+   5. **PRACTICA2:** Semaforo
+      * Con lo aprendido hasta ahora pedir que el alumno desarrolle una secuencia de luces de semáforo
+      * Explicación del código
+   6
+
 
 
 
