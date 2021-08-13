@@ -17,15 +17,26 @@
       * Bloque de terminales de alimentación 
       * Conector USB
       * Conector de alimentación externa
+   5. Ecosistema de módulos Grove
 
-2. Estructura básica de un programa
+2. Estructura básica de un programa en Arduino
    1. Introducción al concepto de funciones
        * Concepto de [caja negra en programación](https://es.wikipedia.org/wiki/Caja_negra_(sistemas))
-   2. Las funciones loop y setup en un programa de Arduino
-   3. Configuración de pines como entradas / salidas
+       * Declaración y definición de funciones
+       * Llamada a funciones
+       * Argumentos de las funciones
+   2. Variables
+      * Tipos de datos char, int y float
+      * Declaración de variables
+      * Uso de variables
+   3. Las funciones loop y setup en un programa de Arduino
+
+3. Pines de entrada y salida digitales
+   1. Configuración de pines como entradas / salidas
       * Función pinMode()
+   2. Modificando el valor de los pines de 
       * Función digitalWrite()
-      * Función digitalRead()
+
 
 
 
