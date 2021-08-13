@@ -1,6 +1,6 @@
 # Temario del curso #
 
-1. Preparación
+1. INTRODUCCIÓN Y PREPARACIÓN
 
    1. Instalación de Arduino IDE
    2. Conocimiento básico del entorno de desarrollo
@@ -19,7 +19,7 @@
       * Conector de alimentación externa
    5. Ecosistema de módulos Grove
 
-2. Estructura básica de un programa en Arduino
+2. ESTRUCTURA BÁSICA DE UN PROGRAMA EN ARDUINO
    1. Introducción al concepto de funciones
        * Concepto de [caja negra en programación](https://es.wikipedia.org/wiki/Caja_negra_(sistemas))
        * Declaración y definición de funciones
@@ -31,22 +31,25 @@
       * Uso de variables
    3. Las funciones loop y setup en un programa de Arduino
 
-3. Pines de entrada y salida digitales
+3. SALIDAS DIGITALES
    1. Configuración de pines como entradas / salidas
       * Función pinMode()
    2. Escribiendo los pines de salida
       * Función digitalWrite()
       * Función delay()
    3. Conexión de un LED a la placa Arduino
-   4. **PRACTICA1:** Parpadeo
+   4. **PRACTICA1: Parpadeo**
       * Explicación del código
       * Carga del primer programa
       * Modificaciones y variaciones del programa básico
-   5. **PRACTICA2:** Semaforo
+   5. **PRACTICA2: Semáforo**
       * Con lo aprendido hasta ahora pedir que el alumno desarrolle una secuencia de luces de semáforo
       * Explicación del código
-   6
+   6. **PRACTICA3: Secuencia
+      * Permitir que el estudiante agregue más LEDs a su proyecto y realice una secuencia de luces a su gusto
+      * Explicación del código
 
+4. ENTRADAS DIGITALES
 
 
 
