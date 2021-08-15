@@ -1,4 +1,4 @@
-# Lista de materiales #
+# Materiales proporcionados por Geek Factory #
 
 Las prácticas en este curso requieren los siguientes materiales:
 
@@ -11,6 +11,10 @@ Las prácticas en este curso requieren los siguientes materiales:
 * 1 x Juego de cables tipo dupont con 40 piezas **$20**
 
 **Costo total de material:** $872
+
+## Material opcional ##
+
+* 1 x Circuito impreso con LEDs de colores tipo semáforo
 
 # Materiales que aporta el alumno #
 
