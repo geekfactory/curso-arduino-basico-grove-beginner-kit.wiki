@@ -47,7 +47,7 @@
    5. **PRACTICA2: Semáforo**
       * Con lo aprendido hasta ahora pedir que el alumno desarrolle una secuencia de luces de semáforo
       * Explicación del código
-   6. **PRACTICA3: Secuencia
+   6. **PRACTICA3: Secuencia**
       * Permitir que el estudiante agregue más LEDs a su proyecto y realice una secuencia de luces a su gusto
       * Explicación del código
 
@@ -58,6 +58,7 @@
       * Constantes INPUT e INPUT_PULLUP - Configuración de pines como entradas
    2. Leyendo pines de entrada
       * Función digitalRead();
+   3. Conexión de un botón a la placa Arduino
     
 
 
