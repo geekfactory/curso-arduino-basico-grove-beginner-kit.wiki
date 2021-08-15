@@ -16,6 +16,6 @@ Las prácticas en este curso requieren los siguientes materiales:
 
 * Laptop
 * Kit de herramienta básico (opcional)
-   * Pinzas de punta y de corte
-   * Desarmadores miniatura
-   * Multimetro básico
+    * Pinzas de punta y de corte
+    * Desarmadores miniatura
+    * Multimetro básico
