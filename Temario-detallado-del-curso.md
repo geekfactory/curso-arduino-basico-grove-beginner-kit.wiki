@@ -57,8 +57,16 @@
       * Parámetros de la función pinMode()
       * Constantes INPUT e INPUT_PULLUP - Configuración de pines como entradas
    2. Leyendo pines de entrada
-      * Función digitalRead();
+      * Función digitalRead()
    3. Conexión de un botón a la placa Arduino
+   4. **PRACTICA 4: Control de LED con botón**
+   5. **PRACTICA 5: Control de LED con dos botones**
+
+5. PUERTO SERIE
+   1. Conceptos básicos de la comunicación serial
+   2. Transmisión de información desde Arduino a PC
+      1. Función Serial.begin()
+      2. Funciones Serial.print() y Serial.println()
     
 
 
