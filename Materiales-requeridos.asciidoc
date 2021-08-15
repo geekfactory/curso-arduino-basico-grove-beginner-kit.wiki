@@ -1,0 +1,21 @@
+# Lista de materiales #
+
+Las prácticas en este curso requieren los siguientes materiales:
+
+* 1 x Grove Beginner Kit (entrenadora compatible con Arduino). **$780**
+* 1 x Protoboard blanco grande (830 puntos) **$50**
+* 8 x LEDs de colores **$8**
+* 10 x Resistencias de 330 Ohms **$5**
+* 5 x Resistencias de 10 KOhms **$3**
+* 2 x Botones o pulsadores **$6**
+* 1 x Juego de cables tipo dupont con 40 piezas **$20**
+
+**Costo total de material:** $872
+
+# Materiales que aporta el alumno #
+
+* Laptop
+* Kit de herramienta básico (opcional)
+   * Pinzas de punta y de corte
+   * Desarmadores miniatura
+   * Multimetro básico
