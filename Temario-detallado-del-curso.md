@@ -34,6 +34,8 @@
 3. SALIDAS DIGITALES
    1. Configuración de pines como entradas / salidas
       * Función pinMode()
+      * Parámetros de la función pinMode()
+      * Constante OUTPUT - Configuración de pines como salidas
    2. Escribiendo los pines de salida
       * Función digitalWrite()
       * Función delay()
@@ -50,6 +52,13 @@
       * Explicación del código
 
 4. ENTRADAS DIGITALES
+   1. Configuración de pines como entradas / salidas
+      * Función pinMode()
+      * Parámetros de la función pinMode()
+      * Constantes INPUT e INPUT_PULLUP - Configuración de pines como entradas
+   2. Leyendo pines de entrada
+      * Función digitalRead();
+    
 
 
 
