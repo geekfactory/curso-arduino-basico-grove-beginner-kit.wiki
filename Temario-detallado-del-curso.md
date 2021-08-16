@@ -1,5 +1,3 @@
-# Temario del curso #
-
 1. INTRODUCCIÓN Y PREPARACIÓN
 
    1. Instalación de Arduino IDE
